@@ -1,0 +1,6 @@
+{
+  "name": "Code-JudgeX",
+  "description": "An advanced full-stack LeetCode-like judge platform with real-time AI code analysis, multi-language compiler, built-in Postman tester, and personalized AI notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

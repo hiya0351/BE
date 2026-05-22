@@ -1,0 +1,97 @@
+{
+  "users": {
+    "demo@codejudgex.com": {
+      "username": "CodeMaster_X",
+      "email": "demo@codejudgex.com",
+      "streak": 5,
+      "solvedCount": 3,
+      "solvedList": [
+        "1",
+        "4",
+        "11"
+      ],
+      "categoryStats": {
+        "Arrays": 1,
+        "Greedy": 1,
+        "Math": 1
+      },
+      "joinedAt": "2026-05-17T03:56:55.832Z"
+    },
+    "gursimrank609@gmail.com": {
+      "username": "Gursimran",
+      "email": "gursimrank609@gmail.com",
+      "streak": 1,
+      "solvedCount": 0,
+      "solvedList": [],
+      "categoryStats": {},
+      "joinedAt": "2026-05-22T03:56:55.837Z"
+    }
+  },
+  "submissions": [
+    {
+      "id": "sub-1",
+      "email": "demo@codejudgex.com",
+      "questionId": "1",
+      "questionTitle": "Two Sum",
+      "language": "javascript",
+      "code": "function twoSum(nums, target) {\n    const map = new Map();\n    for (let i = 0; i < nums.length; i++) {\n        const complement = target - nums[i];\n        if (map.has(complement)) {\n            return [map.get(complement), i];\n        }\n        map.set(nums[i], i);\n    }\n    return [];\n};",
+      "status": "Accepted",
+      "runtime": 54,
+      "memory": "O(N)",
+      "timeComplexity": "O(N)",
+      "spaceComplexity": "O(N)",
+      "analysis": "### Code Completeness & Efficiency Analysis\nThis is a highly optimized linear-scan approach utilizing a Hash Map to resolve the Two Sum problem in a single pass. \n\n#### Time Complexity Proof:\n- We iterate through the list of length $N$ exactly once.\n- Inside the loop, hash lookup `Map.has` and insertion `Map.set` both operate in $O(1)$ amortized time complexity.\n- Total Time Complexity: $O(N)$.\n\n#### Space Complexity Proof:\n- In the worst case, we might store up to $N - 1$ elements in the map (when the solution involves the last element).\n- Total Space Complexity: $O(N)$.",
+      "suggestions": [
+        "Good choice of hash map. No further optimizations possible as O(N) time represents the lower bound of search complexity.",
+        "Consider adding parameter validations to check for edge cases where nums is null or nums.length < 2.",
+        "Using explicit variable names instead of mathematical complements can make the code easier to maintain in larger codebases."
+      ],
+      "submittedAt": "2026-05-18T03:56:55.833Z"
+    },
+    {
+      "id": "sub-2",
+      "email": "demo@codejudgex.com",
+      "questionId": "4",
+      "questionTitle": "Best Time to Buy and Sell Stock",
+      "language": "python",
+      "code": "def maxProfit(prices):\n    min_price = float('inf')\n    max_prof = 0\n    for price in prices:\n        if price < min_price:\n            min_price = price\n        elif price - min_price > max_prof:\n            max_prof = price - min_price\n    return max_prof",
+      "status": "Accepted",
+      "runtime": 88,
+      "memory": "O(1)",
+      "timeComplexity": "O(N)",
+      "spaceComplexity": "O(1)",
+      "analysis": "### Single Pass greedy Stock Trading Analysis\nThis is the classic Kadane-inspired single pass stock scanning approach which is extremely robust.\n\n#### Mathematical Proof:\n- Time complexity is $O(N)$ because the stock prices are traversed exactly once.\n- Space complexity is $O(1)$ because we only maintain auxiliary counters (`min_price`, `max_prof`) regardless of price list size.",
+      "suggestions": [
+        "Your implementation is outstanding and has full memory optimization.",
+        "For large price values, Python automatically handles arbitrarily large integers, but ensure boundaries do not cause CPU latency."
+      ],
+      "submittedAt": "2026-05-20T03:56:55.833Z"
+    }
+  ],
+  "emails": [
+    {
+      "id": "mail-1779422215841",
+      "recipient": "gursimrank609@gmail.com",
+      "subject": "Welcome to Code-JudgeX! Let the algorithms flow! 🚀",
+      "body": "Hi Gursimran,\n\nWelcome to Code-JudgeX! This platform is your portal to mastering complex algorithmic challenges, analysing space/time complexities, and preparing for technical roles.\n\nWe have set up your coding profile and registered your credentials into our Node-Express backend database. Feel free to explore our questions bank and run your code on any IDE.\n\nHappy coding,\nYour AI Judge @ Code-JudgeX",
+      "sentAt": "2026-05-22T03:56:55.841Z",
+      "type": "Welcome"
+    },
+    {
+      "id": "mail-1",
+      "recipient": "demo@codejudgex.com",
+      "subject": "Welcome to Code-JudgeX Community! 🚀",
+      "body": "Hello CodeMaster_X,\n\nWelcome to Code-JudgeX! 💻\n\nWe are absolutely thrilled to welcome you to our AI-powered competitive coding and learning hub.\n\nHere is what you can explore straight away:\n1. Solve over 15+ rich algorithmic questions with multi-language support (JavaScript, Python, C++, Java).\n2. Explore our Advanced AI Complexity Engine which parses and critiques your submissions in real-time, helping you master Big-O notation.\n3. Test and debug endpoints with our built-in customized Postman Simulator directly in the dashboard.\n\nStay focused, build your coding streak daily, and let code flow!\n\nBest Regards,\nTeam Code-JudgeX AI 🤖",
+      "sentAt": "2026-05-17T03:56:55.833Z",
+      "type": "Welcome"
+    },
+    {
+      "id": "mail-2",
+      "recipient": "demo@codejudgex.com",
+      "subject": "Level Up! 🌟 Milestone Achieve: Two Sum Solved!",
+      "body": "Nice work, CodeMaster_X!\n\nYou've successfully conquered the classic 'Two Sum' problem with an optimum runtime using JavaScript.\n\nOur Code-JudgeX AI analyzed your code and found:\n- Execution Status: Accepted\n- Time Complexity: O(N) [Optimal]\n- Space Complexity: O(N)\n- Feedback: Incredible linear hash scanning. You chose the gold standard solution.\n\nKeep pushing, master the algorithms, and code on!\n\nBest,\nYour Personal AI Judge @ Code-JudgeX 💻",
+      "sentAt": "2026-05-18T03:56:55.833Z",
+      "type": "Submission"
+    }
+  ]
+}
